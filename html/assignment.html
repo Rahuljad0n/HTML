@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>question1</h3>
+    <table border = "black">
+        <caption>student information</caption>
+        
+            <tr>
+                <th rowspan = "6">info</th>
+                <th rowspan = "2">name</th>
+                <th colspan = "2">address</th>
+            </tr>
+            <tr>
+                <td>city</td>
+                <td>house</td>
+            </tr>
+       
+            <tr>
+                <td>A</td>
+                <td>delhi</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>B</td>
+                <td>mumbai</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>kolkata</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>up</td>
+                <td>4</td>
+            </tr>
+       
+    </table>
+    <h3>question2</h3>
+    <form>
+        <div>
+            <label for = "name">name</label>
+            <input type = "text" id = "name">
+        </div>
+       <div>
+        <label for = "sex">sex:</label>
+        <input type = "radio" name = "sex" id = "male" value = "male">
+        <label for = "male">male</label> 
+        <input type = "radio" name = "sex" id = "female" value = "female">
+        <label for = "female">female</label> 
+       </div>
+       <label for = "country">country</label>
+       <select name = "country" id = "country">
+           <option>select an option</option>
+           <option value = "india">india</option>
+           <option value = "indonesia">indonesia</option>
+           <option value = "dubai">dubai</option>
+           <option value = "us">us</option>
+       </select>
+       <div>
+        <label for = "message">message</label><br>
+        <textarea id = "message" name = "message"
+         placeholder = "write your message"
+         cols = "30" rows = "8"></textarea>
+       </div>
+       <input type = "checkbox" id = "subscribe">
+       <label for = "subscribe?">subscribe?</label>
+       <div>
+       <button>submit</button>
+       </div>
+    </form>
+    <h3>question3</h3>
+    <form>
+        <div>
+          <caption>feedback form</caption>
+        </div>
+        <div></div>  
+          <br>
+          <label for = "name">name:</label>
+          <input type = "text" id = "name" placeholder = "write name">
+          <br>
+          <label for = "email">email:</label>
+          <input type = "text" id = "email" placeholder = "write email">
+       </div>
+        <div>
+        <label for = "message">message</label><br>
+        <textarea id = "message" name = "message"
+         placeholder = "write your message"
+         cols = "40" rows = "4"></textarea>
+       </div>
+       <br>
+       <div>
+        rate us our of 5:
+        <br>
+        <input type = "radio" name = "rating" id = "1">
+        <label for = "1">1</label>
+        <br>
+         <input type = "radio" name = "rating" id = "2">
+        <label for = "2">2</label>
+        <br>
+         <input type = "radio" name = "rating" id = "3">
+        <label for = "3">3</label>
+        <br>
+         <input type = "radio" name = "rating" id = "4">
+        <label for = "4">4</label>
+        <br>
+         <input type = "radio" name = "rating" id = "5">
+        <label for = "5">5</label>
+       </div>
+        <br>
+        <button>send your message</button>
+    </form>
+</body>
+</html>
